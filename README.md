@@ -131,5 +131,5 @@ GitHub Actions (`.github/workflows/Build.yml`) runs on every push and pull reque
 - **Persistent storage** — uses EF Core InMemory; data resets on restart
 - **Multi-tenant isolation** — no org/league scoping beyond sport and team ID
 - **Pagination** — depth chart and backup responses return all results
-- **Browser / E2E tests** — integration tests cover all four PDF operations via HTTP; no Playwright/Cypress
+- **Browser / E2E tests** — integration tests cover all four operations via HTTP; no Playwright/Cypress
 - **Image registry push** — CI builds the image but does not push; add `DOCKER_USERNAME`/`DOCKER_PASSWORD` secrets and set `push: true` to enable
