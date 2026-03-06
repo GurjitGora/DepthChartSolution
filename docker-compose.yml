@@ -1,0 +1,13 @@
+version: "3.2"
+services:
+  depthchartapi:
+    image: depthchart-api:latest
+    ports:
+      - "5000:8080"
+    restart: always
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+
+networks:
+  default:
+    name: depthchartapi

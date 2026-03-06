@@ -1,0 +1,15 @@
+version: "3.2"
+services:
+  depthchartapi-debug:
+    build:
+      context: .
+      dockerfile: src/DepthChart.Api/Dockerfile
+    ports:
+      - "5000:8080"
+    restart: always
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+
+networks:
+  default:
+    name: depthchartapi-debug
